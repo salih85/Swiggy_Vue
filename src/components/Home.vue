@@ -272,7 +272,7 @@ export default {
 .food-scroll {
   display: flex;
   overflow-x: auto;
-  gap: 39px;
+  gap: 32px;
   scrollbar-width: none;
 }
 
@@ -283,19 +283,23 @@ export default {
 .food-card {
   flex: 0 0 auto;
   text-align: center;
-  width: 120px;
+  background: transparent; /* no white card */
 }
 
 .food-card img {
-  width: 100px;
-  height: 100px;
+  width: 140px;      /* Bigger snacks! */
+  height: 140px;
   object-fit: cover;
-  transition: transform 0.3s;
+  border-radius: 12px;
 }
 
-.food-card img:hover {
-  transform: scale(1.08);
+.items {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: black;
 }
+
 
 
 

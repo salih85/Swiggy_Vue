@@ -59,7 +59,7 @@
             <p>Made from our Diwali Blend espresso, a signature blonde roast topped steamed milk and finished off with a delicious Saffron Flavoured cream foam with rose crumbs to reel in those Diwali feels. Serving size (ml)/Calories (kcal) - Short (237ml) - 265 kcal, Tall (354ml) - 378 kcal, Grande (473ml) - 459 kcal, Venti (591ml) - 554 kcal. Allergen - Contains Milk, Soy, Wheat.</p>
           </div>
           <div class="item-img">
-            <img src="../img/coffee/saffron.avif" alt="coffee" />
+           <img src="/coffee/saffron.avif" alt="coffee" />
             <button class="add-btn">ADD</button>
           </div>
         </div>
@@ -72,7 +72,7 @@
             <p>Starbucks Signature cold brew shaken with oat and condensed milk accentuated with marigold drizzle. Serving size (ml)/Calories (kcal) - Tall (354ml) - 197 kcal, Grande (473ml) - 309 kcal, Venti (591ml) - 336 kcal. Allergen - Contains Milk, Oats.</p>
           </div>
           <div class="item-img">
-            <img src="../img/coffee/marigold.avif" alt="coffee" />
+            <img src="/coffee/marigold.avif" alt="coffee" />
             <button class="add-btn">ADD</button>
           </div>
         </div>
@@ -84,7 +84,7 @@
             <p>Crafted with premium espresso, steamed milk, velvety foam, and a touch of bittersweet cocoa for a chocolaty twist! Short (237ml) - 152 kcal / Tall (354ml) - 199 kcal / Grande (473ml) - 316 kcal / Venti (591ml) 411 kcal. Allergens: Contains Milk.</p>
           </div>
           <div class="item-img">
-            <img src="../img/coffee/cocoa.avif" alt="coffee" />
+            <img src="/coffee/cocoa.avif" alt="coffee" />
             <button class="add-btn">ADD</button>
           </div>
         </div>
@@ -96,7 +96,7 @@
             <p>Our Masala Chai gets a glow up with the essence of saffron. Picco (180ml) - 281 kcal/Short (237ml)- 317 kcal. Allergens: Contains Milk, Wheat.</p>
           </div>
           <div class="item-img">
-            <img src="../img/coffee/masalachai.avif" alt="coffee" />
+            <img src="/coffee/masalachai.avif" alt="coffee" />
             <button class="add-btn">ADD</button>
           </div>
         </div>
