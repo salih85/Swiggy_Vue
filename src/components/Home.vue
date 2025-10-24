@@ -283,11 +283,11 @@ export default {
 .food-card {
   flex: 0 0 auto;
   text-align: center;
-  background: transparent; /* no white card */
+  background: transparent; 
 }
 
 .food-card img {
-  width: 140px;      /* Bigger snacks! */
+  width: 140px;     
   height: 140px;
   object-fit: cover;
   border-radius: 12px;
@@ -299,9 +299,6 @@ export default {
   font-weight: 600;
   color: black;
 }
-
-
-
 
 .restaurants-page {
   font-family: "Poppins", sans-serif;
